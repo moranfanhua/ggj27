@@ -1,0 +1,41 @@
+# Unreal build outputs (also applies to plugins)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+StagedBuilds/
+/.vsconfig.user
+/LocalBuilds/
+/Packaged/
+/Releases/
+
+# Keep Build/ resources, Config/, Source/, Content/ and plugin descriptors.
+Content/Developers/
+
+# Generated IDE projects and local settings
+.vs/
+.idea/
+.fleet/
+.cache/
+.clangd/
+*.sln
+*.slnx
+*.suo
+*.vcxproj*
+*.user
+*.DotSettings.user
+*.code-workspace
+*.xcworkspace/
+*.xcodeproj/
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+compile_commands.json
+.vscode/*
+!/.vscode/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
